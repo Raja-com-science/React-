@@ -182,3 +182,22 @@
     border-right-color: var(--border);
   }
 }
+.col-2{
+  height: 50px;
+  width: 100px;
+}
+button{
+  height: 40px;
+  width: 100px;
+  margin: 10px;
+}
+/* .todo-item{
+  font-weight: 500;
+  color: blue;
+  margin-top: 10px;
+} */
+.todo-list{
+  margin-top: 10px;
+  border-radius: 20px;
+
+}
