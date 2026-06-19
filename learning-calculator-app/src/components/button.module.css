@@ -1,0 +1,12 @@
+.two{
+  height: 50px;
+  width: 70px;
+  color: white;
+  background-color: blue;
+  margin: 3px;
+}
+.btn10{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}

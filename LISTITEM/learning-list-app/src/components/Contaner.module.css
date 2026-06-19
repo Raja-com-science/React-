@@ -1,0 +1,9 @@
+.Contaner{
+  width: 50%;
+  background-color: aqua;
+  text-align: center;
+  font-weight: 700;
+  border: 2px solid black;
+  margin-top: 10px;
+  margin-left: 5px;
+}
